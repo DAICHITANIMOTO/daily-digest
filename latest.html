@@ -224,7 +224,7 @@ footer p { margin: 0.5rem 0; }
       <div class="sub">機械的な変化検知で引っかかった銘柄に加えて、常時ウォッチ指定銘柄を深掘りし、残りは1行に圧縮した日次版です。</div>
     </div>
     <div class="meta-block">
-      2026-11-27 07:31 生成<br>
+      2026-11-30 07:32 生成<br>
       データソース: データ取得.py(yfinance)
     </div>
   </div>
@@ -236,21 +236,136 @@ footer p { margin: 0.5rem 0; }
   <h2>前日の米国市場(実証エッジ)</h2>
   <div class="lead">投資Botterで実証済みの数少ないエッジの一つ。前日の米国市場の動きは、翌営業日の日本株全体とOOS的中率62.3%で連動することが検証されている(方向性の連動傾向であり、個別銘柄の値動きを予測するものではない)。</div>
   <div class="stat-grid">
-    <div class="stat"><div class="label">S&amp;P500(前日比)</div><div class="value loss">-0.25%</div></div>
-    <div class="stat"><div class="label">日経平均(前日比)</div><div class="value loss">-2.78%</div></div>
-    <div class="stat"><div class="label">ドル円</div><div class="value">159.22円</div></div>
-    <div class="stat"><div class="label">as of</div><div class="value" style="font-size:1rem;">2026-11-26</div></div>
+    <div class="stat"><div class="label">S&amp;P500(前日比)</div><div class="value gain">+1.60%</div></div>
+    <div class="stat"><div class="label">日経平均(前日比)</div><div class="value gain">+2.11%</div></div>
+    <div class="stat"><div class="label">ドル円</div><div class="value">159.50円</div></div>
+    <div class="stat"><div class="label">as of</div><div class="value" style="font-size:1rem;">2026-11-29</div></div>
   </div>
 </section>
 
 <section>
-  <div class="banner tone-alert">本日、2銘柄を深掘りしました: JX金属、キオクシアホールディングス</div>
+  <div class="banner tone-alert">本日、6銘柄を深掘りしました: Gライト・再エネインフラ、DOWA HLDG、太陽誘電、川崎重工業、JX金属、キオクシアホールディングス</div>
 </section>
 
 <section>
-  <h2>本日の深掘り(2銘柄)</h2>
+  <h2>本日の深掘り(6銘柄)</h2>
   <div class="lead">機械検知で引っかかった銘柄+常時ウォッチ指定銘柄。</div>
   <div class="card-grid">
+    
+    <div class="card loss">
+      <div class="card-body">
+        <div class="card-head">
+          <div>
+            <div class="code">509A <span class="pill na">Tier C: 非該当</span></div>
+            <div class="name">Gライト・再エネインフラ</div>
+          </div>
+          <div class="pnl loss">
+            <div class="pct">-1.63%</div>
+            <div class="amt">前日終値67,500円→本日66,400円</div>
+          </div>
+        </div>
+        
+        <div class="metrics"><div><div class="m-label">配当利回り</div><div class="m-value">5.49%</div></div><div><div class="m-label">含み損益</div><div class="m-value">-17.00%</div></div><div><div class="m-label">損益額</div><div class="m-value">-13,600円</div></div></div>
+        <div class="badges"></div>
+        <ul class="machine-facts"><li>価格が前回比-5.68%変化(70400.0→66400.0)</li><li>[開示] 直近35日以内に新規開示なし</li></ul>
+        
+        <div class="summary-text"></div>
+        
+        <details class="more">
+          <summary>Claude解釈(考察)を見る</summary>
+          <div class="detail-body"><p>**事実：** Gライト・再エネインフラ（509A）は本日-1.63%でした。前回検知時の70,400円から66,400円まで、合計-5.68%下がっています。この-5.68%は本日1日分ではなく、前回検知からの累計です。
+
+**要因の整理：** 再エネ系のインフラファンド（発電所に投資して分配金を出す上場商品）は、一般に次の点に左右されやすい商品です。
+- 国内の金利水準（分配金の利回りが他の運用先と比べられるため）
+- 発電量（天候や日照による）
+- 出力制御（電力会社の指示で発電を止められること）
+- 分配金の見通し
+- 売買の厚み（取引量が少ないと、少しの売りでも値が動きやすい）
+
+今回どの要因が効いたのかは確認できていません（ウェブ検索が許可されず、関連ニュースは調べられませんでした）。</p></div>
+        </details>
+      </div>
+    </div>
+    
+    <div class="card gain">
+      <div class="card-body">
+        <div class="card-head">
+          <div>
+            <div class="code">5714 <span class="pill margin-mid">Tier B: 留保あり</span></div>
+            <div class="name">DOWA HLDG</div>
+          </div>
+          <div class="pnl gain">
+            <div class="pct">+6.24%</div>
+            <div class="amt">前日終値7,343円→本日7,801円</div>
+          </div>
+        </div>
+        
+        <div class="metrics"><div><div class="m-label">配当利回り</div><div class="m-value">5.32%</div></div><div><div class="m-label">PER</div><div class="m-value">5.1倍</div></div><div><div class="m-label">PBR</div><div class="m-value">0.95倍</div></div><div><div class="m-label">含み損益</div><div class="m-value">-16.01%</div></div><div><div class="m-label">損益額</div><div class="m-value">-1,487円</div></div></div>
+        <div class="badges"></div>
+        <ul class="machine-facts"><li>価格が前回比+6.24%変化(7343.0→7801.0)</li><li>[macro] XLB前営業日比: +1.84%</li><li>[為替感応度・暫定] 輸出系(コモディティ価格連動)(確信度: 中、投資Botter未検証)</li><li>[開示] 直近35日以内に新規開示なし</li></ul>
+        
+        <div class="summary-text"></div>
+        
+        <details class="more">
+          <summary>Claude解釈(考察)を見る</summary>
+          <div class="detail-body"><p>DOWA HLDG（5714）は本日+6.24%でした。米国素材セクターETF（XLB）の前営業日比+1.84%を大きく上回っています。ただ、XLBとの連動性は「有意だが留保あり」の判定です。無関係なETFでも約5割の確率で同程度に有意になるため、XLBで値動きを説明する根拠としては弱いです。同社は非鉄製錬やリサイクルが主力で、金・銀・銅・亜鉛などの金属価格と為替に左右されやすい事業構造と推定されます。ただし、この分類は定量的に検証していない暫定的なものです。</p></div>
+        </details>
+      </div>
+    </div>
+    
+    <div class="card gain">
+      <div class="card-body">
+        <div class="card-head">
+          <div>
+            <div class="code">6976 <span class="pill edge-yes">Tier A: 頑健</span></div>
+            <div class="name">太陽誘電</div>
+          </div>
+          <div class="pnl gain">
+            <div class="pct">+8.63%</div>
+            <div class="amt">前日終値6,130円→本日6,659円</div>
+          </div>
+        </div>
+        
+        <div class="metrics"><div><div class="m-label">配当利回り</div><div class="m-value">1.35%</div></div><div><div class="m-label">PER</div><div class="m-value">52.5倍</div></div><div><div class="m-label">PBR</div><div class="m-value">2.31倍</div></div><div><div class="m-label">含み損益</div><div class="m-value">-40.81%</div></div><div><div class="m-label">損益額</div><div class="m-value">-9,182円</div></div></div>
+        <div class="badges"></div>
+        <ul class="machine-facts"><li>価格が前回比+8.63%変化(6130.0→6659.0)</li><li>[macro] SOXX前営業日比: +4.76%</li><li>[為替感応度・暫定] 輸出系(為替感応度高)(確信度: 中〜高、投資Botter未検証)</li><li>[開示] 直近35日以内に新規開示なし</li></ul>
+        
+        <div class="summary-text"></div>
+        
+        <details class="more">
+          <summary>Claude解釈(考察)を見る</summary>
+          <div class="detail-body"><p>**太陽誘電（6976）本日の値動き整理**
+
+本日の株価は+8.63%で、対応する米国半導体ETF（SOXX）の前営業日比+4.76%と同じ方向に動きました。ねじれ（逆方向の動き）は検知されていません。投資Botterの検証では、この銘柄は米国セクター指標との連動が統計的に確認された数少ない保有銘柄です。このため、米国半導体株の動きに左右されやすい状況といえます。また暫定的な分類では輸出系とされ、為替の影響も受けやすいと考えられます。ただしこの分類は定量的に検証されたものではありません。</p></div>
+        </details>
+      </div>
+    </div>
+    
+    <div class="card gain">
+      <div class="card-body">
+        <div class="card-head">
+          <div>
+            <div class="code">7012 <span class="pill margin-mid">Tier B: 留保あり</span></div>
+            <div class="name">川崎重工業</div>
+          </div>
+          <div class="pnl gain">
+            <div class="pct">+6.47%</div>
+            <div class="amt">前日終値1,492円→本日1,588円</div>
+          </div>
+        </div>
+        
+        <div class="metrics"><div><div class="m-label">配当利回り</div><div class="m-value">2.47%</div></div><div><div class="m-label">PER</div><div class="m-value">11.4倍</div></div><div><div class="m-label">PBR</div><div class="m-value">1.38倍</div></div><div><div class="m-label">含み損益</div><div class="m-value">-48.76%</div></div><div><div class="m-label">損益額</div><div class="m-value">-151,100円</div></div></div>
+        <div class="badges"></div>
+        <ul class="machine-facts"><li>価格が前回比+6.47%変化(1491.5→1588.0)</li><li>[macro] XLI前営業日比: +1.60%</li><li>[為替感応度・暫定] 輸出系(為替感応度中〜高、防衛は国内向けの側面も)(確信度: 中、投資Botter未検証)</li><li>[開示] 直近35日以内に新規開示なし</li></ul>
+        
+        <div class="summary-text"></div>
+        
+        <details class="more">
+          <summary>Claude解釈(考察)を見る</summary>
+          <div class="detail-body"><p>川崎重工業(7012)は本日+6.47%で、米国資本財セクターETF(XLI)の前営業日比+1.60%を大きく上回りました。ETFとの連動は統計的に「有意だが留保あり」で、時期によっては有意でなくなることもあるため、米国セクターの動きは参考程度の材料です。この差の大部分は、個別材料や国内要因によるものと整理できます。為替については、輸出系として感応度は中〜高と見られる一方、防衛事業は国内向けの面もあります。ただしこれは未検証の暫定的な分類です。</p></div>
+        </details>
+      </div>
+    </div>
     
     <div class="card gain">
       <div class="card-body">
@@ -260,29 +375,27 @@ footer p { margin: 0.5rem 0; }
             <div class="name">JX金属</div>
           </div>
           <div class="pnl gain">
-            <div class="pct">+6.13%</div>
-            <div class="amt">前日終値1,730円→本日1,836円</div>
+            <div class="pct">+7.82%</div>
+            <div class="amt">前日終値1,836円→本日1,980円</div>
           </div>
         </div>
         
-        <div class="metrics"><div><div class="m-label">配当利回り</div><div class="m-value">2.02%</div></div><div><div class="m-label">PER</div><div class="m-value">10.8倍</div></div><div><div class="m-label">PBR</div><div class="m-value">2.42倍</div></div><div><div class="m-label">含み損益</div><div class="m-value">-55.89%</div></div><div><div class="m-label">損益額</div><div class="m-value">-465,300円</div></div></div>
+        <div class="metrics"><div><div class="m-label">配当利回り</div><div class="m-value">1.77%</div></div><div><div class="m-label">PER</div><div class="m-value">11.6倍</div></div><div><div class="m-label">PBR</div><div class="m-value">2.61倍</div></div><div><div class="m-label">含み損益</div><div class="m-value">-52.44%</div></div><div><div class="m-label">損益額</div><div class="m-value">-436,600円</div></div></div>
         <div class="badges"></div>
-        <ul class="machine-facts"><li>価格が前回比+6.13%変化(1730.0→1836.0)</li><li>[開示] 直近35日以内に新規開示なし</li></ul>
+        <ul class="machine-facts"><li>価格が前回比+7.82%変化(1836.0→1979.5)</li><li>[開示] 直近35日以内に新規開示なし</li></ul>
         
         <div class="summary-text"></div>
         
         <details class="more">
           <summary>Claude解釈(考察)を見る</summary>
-          <div class="detail-body"><p>本日、JX金属（5016）の株価は前回の1,730円から1,836円になり、+6.13%（+106円）上がりました。
+          <div class="detail-body"><p>JX金属（5016）は本日、前回比+7.82%（1,836.0円→1,979.5円）と大きく上がりました。なお、ニュース検索と適時開示の確認は権限がなく実行できなかったため、この上昇の直接のきっかけとなった材料は確認できていません。
 
-今日の値動きのきっかけになったニュースや開示は確認できていません。ツールの使用許可が下りず、ニュースも開示情報も調べられなかったためです。
+同社の株価は主に次の要因に左右されやすい状況です。
+- 半導体向け材料（スパッタリングターゲット等）の需要と、それに対する市場の期待
+- 決算や業績予想の修正などの会社発表
+- 国内の半導体関連株全体の地合い
 
-この銘柄の株価は、主に次の点に左右されやすい状況です。
-- 半導体材料（スパッタリングターゲット等）や情報通信材料の需要と業績見通し
-- 銅などの資源価格による収益への影響
-- 親会社ENEOSが持つ株の売却方針など、株の売り買いのバランス（需給）に関わる話題
-
-今日の原因を特定するには、適時開示とニュースの確認が必要です。</p></div>
+1日で約8%の変動は値動きとして大きい部類で、短期的な売買による振れも出やすい局面です。</p></div>
         </details>
       </div>
     </div>
@@ -295,22 +408,24 @@ footer p { margin: 0.5rem 0; }
             <div class="name">キオクシアホールディングス</div>
           </div>
           <div class="pnl gain">
-            <div class="pct">+12.57%</div>
-            <div class="amt">前日終値6,895円→本日7,762円</div>
+            <div class="pct">+8.86%</div>
+            <div class="amt">前日終値7,762円→本日8,450円</div>
           </div>
         </div>
         
-        <div class="metrics"><div><div class="m-label">配当利回り</div><div class="m-value">0.87%</div></div><div><div class="m-label">PER</div><div class="m-value">10.4倍</div></div><div><div class="m-label">PBR</div><div class="m-value">4.23倍</div></div><div><div class="m-label">含み損益</div><div class="m-value">-61.03%</div></div><div><div class="m-label">損益額</div><div class="m-value">-364,747円</div></div></div>
+        <div class="metrics"><div><div class="m-label">配当利回り</div><div class="m-value">0.71%</div></div><div><div class="m-label">PER</div><div class="m-value">11.3倍</div></div><div><div class="m-label">PBR</div><div class="m-value">4.61倍</div></div><div><div class="m-label">含み損益</div><div class="m-value">-57.58%</div></div><div><div class="m-label">損益額</div><div class="m-value">-344,107円</div></div></div>
         <div class="badges"></div>
-        <ul class="machine-facts"><li>価格が前回比+12.57%変化(6895.0→7762.0)</li><li>[macro] SOXX前営業日比: -0.50%</li><li>[watch] 常時ウォッチ指定銘柄</li><li>[為替感応度・暫定] 輸出系(為替感応度おそらく高)(確信度: 低〜中、投資Botter未検証)</li><li>[開示] 直近35日以内に新規開示なし</li></ul>
+        <ul class="machine-facts"><li>価格が前回比+8.86%変化(7762.0→8450.0)</li><li>[macro] SOXX前営業日比: +4.76%</li><li>[watch] 常時ウォッチ指定銘柄</li><li>[為替感応度・暫定] 輸出系(為替感応度おそらく高)(確信度: 低〜中、投資Botter未検証)</li><li>[開示] 直近35日以内に新規開示なし</li></ul>
         
         <div class="summary-text"></div>
         
         <details class="more">
           <summary>Claude解釈(考察)を見る</summary>
-          <div class="detail-body"><p>キオクシアHD(285A)は本日+12.57%でした。一方、前営業日の米半導体ETF(SOXX)は-0.50%と逆の動きです。この銘柄とSOXXの連動は統計的な裏付けが弱いため参考程度ですが、少なくとも本日の上昇は米国の半導体セクター全体の動きでは説明しにくいです。個別の材料や国内の需給が効いた可能性がありますが、具体的な要因はまだ確認していません。
+          <div class="detail-body"><p>キオクシアHD(285A)は本日+8.86%上昇しました。対応する米国半導体ETF(SOXX)も前営業日に+4.76%上昇しており、動きの方向は同じです。
 
-株価を左右しやすい要因としては、NANDメモリ市況(半導体メモリの価格や需要)と為替が挙げられます。ただし「輸出系なので為替の影響を受けやすい」という見方は暫定的な分類で、決算資料などでの定量的な検証はしていません。</p></div>
+ただし、SOXXとの統計的な連動は「有意だが留保あり」の判定です。無関係なETFでも47.4%の確率で同程度に有意になるため、SOXXの上昇を今回の要因とみる根拠は弱いです。
+
+同社はNAND型メモリ(データ保存用の半導体)の専業です。そのため、半導体業界の動向に左右されやすい状況です。為替の影響も受けやすいとみられますが、これは「輸出系」という暫定的な分類(確信度は低〜中、決算資料などでの検証はまだ)にもとづく見方です。</p></div>
         </details>
       </div>
     </div>
@@ -320,11 +435,11 @@ footer p { margin: 0.5rem 0; }
 
 <section>
   <h2>変化なしの銘柄(圧縮表示)</h2>
-  <div class="lead">機械検知の閾値に達せず、常時ウォッチ指定にも入っていない10銘柄です。</div>
+  <div class="lead">機械検知の閾値に達せず、常時ウォッチ指定にも入っていない6銘柄です。</div>
   <div class="table-scroll">
     <table class="tag-table">
       <tr><th>銘柄</th><th class="num">現在値</th><th class="num">前日比</th><th class="num">含み損益</th><th class="num">配当利回り</th><th class="num">PER</th><th class="num">信用倍率</th></tr>
-      <tr><td class="name-cell">ムゲンエステート<span class="code">3299</span></td><td class="num">1,490円</td><td class="num pl-gain">+2.62%</td><td class="num pl-loss">-20.32%</td><td class="num">7.16%</td><td class="num">7.2倍</td><td class="num">1.90倍</td></tr><tr><td class="name-cell">日本化薬<span class="code">4272</span></td><td class="num">1,788円</td><td class="num pl-gain">+0.25%</td><td class="num pl-loss">-0.69%</td><td class="num">3.87%</td><td class="num">9.1倍</td><td class="num">10.80倍</td></tr><tr><td class="name-cell">Gライト・再エネインフラ<span class="code">509A</span></td><td class="num">70,400円</td><td class="num pl-loss">-0.71%</td><td class="num pl-loss">-12.00%</td><td class="num">0.98%</td><td class="num">—</td><td class="num">—</td></tr><tr><td class="name-cell">DOWA HLDG<span class="code">5714</span></td><td class="num">7,343円</td><td class="num pl-gain">+3.18%</td><td class="num pl-loss">-20.94%</td><td class="num">5.83%</td><td class="num">4.8倍</td><td class="num">64.63倍</td></tr><tr><td class="name-cell">6594<span class="code">6594</span></td><td class="num">1,564円</td><td class="num pl-loss">-1.45%</td><td class="num pl-loss">-28.12%</td><td class="num">—</td><td class="num">—</td><td class="num">18.35倍</td></tr><tr><td class="name-cell">太陽誘電<span class="code">6976</span></td><td class="num">6,130円</td><td class="num pl-gain">+4.36%</td><td class="num pl-loss">-45.51%</td><td class="num">1.53%</td><td class="num">48.4倍</td><td class="num">7.49倍</td></tr><tr><td class="name-cell">川崎重工業<span class="code">7012</span></td><td class="num">1,492円</td><td class="num pl-gain">+0.81%</td><td class="num pl-loss">-51.87%</td><td class="num">2.65%</td><td class="num">10.7倍</td><td class="num">24.84倍</td></tr><tr><td class="name-cell">三井住友FG<span class="code">8316</span></td><td class="num">2,980円</td><td class="num pl-loss">-0.37%</td><td class="num pl-loss">-11.60%</td><td class="num">3.34%</td><td class="num">13.7倍</td><td class="num">24.39倍</td></tr><tr><td class="name-cell">三井住友FG<span class="code">8316</span></td><td class="num">2,980円</td><td class="num pl-loss">-0.37%</td><td class="num pl-loss">-11.60%</td><td class="num">3.34%</td><td class="num">13.7倍</td><td class="num">24.39倍</td></tr><tr><td class="name-cell">MRK HLDG<span class="code">9980</span></td><td class="num">80円</td><td class="num pl-gain">+0.00%</td><td class="num pl-loss">-20.00%</td><td class="num">1.25%</td><td class="num">7.1倍</td><td class="num">—</td></tr>
+      <tr><td class="name-cell">ムゲンエステート<span class="code">3299</span></td><td class="num">1,512円</td><td class="num pl-gain">+1.48%</td><td class="num pl-loss">-19.14%</td><td class="num">6.88%</td><td class="num">7.5倍</td><td class="num">1.90倍</td></tr><tr><td class="name-cell">日本化薬<span class="code">4272</span></td><td class="num">1,824円</td><td class="num pl-gain">+2.04%</td><td class="num pl-gain">+1.33%</td><td class="num">3.78%</td><td class="num">9.3倍</td><td class="num">10.80倍</td></tr><tr><td class="name-cell">6594<span class="code">6594</span></td><td class="num">1,596円</td><td class="num pl-gain">+2.05%</td><td class="num pl-loss">-26.65%</td><td class="num">—</td><td class="num">—</td><td class="num">18.35倍</td></tr><tr><td class="name-cell">三井住友FG<span class="code">8316</span></td><td class="num">3,050円</td><td class="num pl-gain">+2.35%</td><td class="num pl-loss">-9.52%</td><td class="num">3.28%</td><td class="num">14.1倍</td><td class="num">24.39倍</td></tr><tr><td class="name-cell">三井住友FG<span class="code">8316</span></td><td class="num">3,050円</td><td class="num pl-gain">+2.35%</td><td class="num pl-loss">-9.52%</td><td class="num">3.28%</td><td class="num">14.1倍</td><td class="num">24.39倍</td></tr><tr><td class="name-cell">MRK HLDG<span class="code">9980</span></td><td class="num">81円</td><td class="num pl-gain">+1.25%</td><td class="num pl-loss">-19.00%</td><td class="num">1.23%</td><td class="num">7.1倍</td><td class="num">—</td></tr>
     </table>
   </div>
 </section>
