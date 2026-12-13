@@ -224,7 +224,7 @@ footer p { margin: 0.5rem 0; }
       <div class="sub">機械的な変化検知で引っかかった銘柄に加えて、常時ウォッチ指定銘柄を深掘りし、残りは1行に圧縮した日次版です。</div>
     </div>
     <div class="meta-block">
-      2026-12-11 07:31 生成<br>
+      2026-12-14 07:32 生成<br>
       データソース: データ取得.py(yfinance)
     </div>
   </div>
@@ -236,38 +236,142 @@ footer p { margin: 0.5rem 0; }
   <h2>前日の米国市場(実証エッジ)</h2>
   <div class="lead">投資Botterで実証済みの数少ないエッジの一つ。前日の米国市場の動きは、翌営業日の日本株全体とOOS的中率62.3%で連動することが検証されている(方向性の連動傾向であり、個別銘柄の値動きを予測するものではない)。</div>
   <div class="stat-grid">
-    <div class="stat"><div class="label">S&amp;P500(前日比)</div><div class="value loss">-2.91%</div></div>
-    <div class="stat"><div class="label">日経平均(前日比)</div><div class="value loss">-1.10%</div></div>
-    <div class="stat"><div class="label">ドル円</div><div class="value">161.54円</div></div>
-    <div class="stat"><div class="label">as of</div><div class="value" style="font-size:1rem;">2026-12-10</div></div>
+    <div class="stat"><div class="label">S&amp;P500(前日比)</div><div class="value gain">+0.28%</div></div>
+    <div class="stat"><div class="label">日経平均(前日比)</div><div class="value loss">-3.76%</div></div>
+    <div class="stat"><div class="label">ドル円</div><div class="value">161.40円</div></div>
+    <div class="stat"><div class="label">as of</div><div class="value" style="font-size:1rem;">2026-12-13</div></div>
   </div>
 </section>
 
 <section>
-  <div class="banner tone-alert">本日、1銘柄を深掘りしました: キオクシアホールディングス</div>
+  <div class="banner tone-alert">本日、5銘柄を深掘りしました: 太陽誘電、Gライト・再エネインフラ、JX金属、DOWA HLDG、キオクシアホールディングス</div>
 </section>
 
 <section>
-  <h2>本日の深掘り(1銘柄)</h2>
+  <h2>本日の深掘り(5銘柄)</h2>
   <div class="lead">機械検知で引っかかった銘柄+常時ウォッチ指定銘柄。</div>
   <div class="card-grid">
     
-    <div class="card gain">
+    <div class="card loss">
+      <div class="card-body">
+        <div class="card-head">
+          <div>
+            <div class="code">6976 <span class="pill edge-yes">Tier A: 頑健</span></div>
+            <div class="name">太陽誘電</div>
+          </div>
+          <div class="pnl loss">
+            <div class="pct">-6.00%</div>
+            <div class="amt">前日終値7,521円→本日7,070円</div>
+          </div>
+        </div>
+        
+        <div class="metrics"><div><div class="m-label">配当利回り</div><div class="m-value">1.27%</div></div><div><div class="m-label">PER</div><div class="m-value">55.8倍</div></div><div><div class="m-label">PBR</div><div class="m-value">2.46倍</div></div><div><div class="m-label">含み損益</div><div class="m-value">-37.16%</div></div><div><div class="m-label">損益額</div><div class="m-value">-8,360円</div></div></div>
+        <div class="badges"></div>
+        <ul class="machine-facts"><li>価格が前回比-6.00%変化(7521.0→7070.0)</li><li>ねじれ検知: SOXX +3.89% vs 当日6976 -6.00%</li><li>[macro] SOXX前営業日比: +3.89%</li><li>[為替感応度・暫定] 輸出系(為替感応度高)(確信度: 中〜高、投資Botter未検証)</li><li>[開示] 直近35日以内に新規開示なし</li></ul>
+        
+        <div class="summary-text"></div>
+        
+        <details class="more">
+          <summary>Claude解釈(考察)を見る</summary>
+          <div class="detail-body"><p>(自動考察の生成に失敗しました: 終了コード1)</p></div>
+        </details>
+      </div>
+    </div>
+    
+    <div class="card loss">
+      <div class="card-body">
+        <div class="card-head">
+          <div>
+            <div class="code">509A <span class="pill na">Tier C: 非該当</span></div>
+            <div class="name">Gライト・再エネインフラ</div>
+          </div>
+          <div class="pnl loss">
+            <div class="pct">-0.54%</div>
+            <div class="amt">前日終値55,700円→本日55,400円</div>
+          </div>
+        </div>
+        
+        <div class="metrics"><div><div class="m-label">配当利回り</div><div class="m-value">6.58%</div></div><div><div class="m-label">含み損益</div><div class="m-value">-30.75%</div></div><div><div class="m-label">損益額</div><div class="m-value">-24,600円</div></div></div>
+        <div class="badges"></div>
+        <ul class="machine-facts"><li>新規TDnet開示: 太陽光発電所月次発電電力量実績及び出力制御に関するお知らせ（2026年11月）</li><li>[開示] 新規開示を検知しましたが取得できませんでした(1件)</li></ul>
+        
+        <div class="summary-text"></div>
+        
+        <details class="more">
+          <summary>Claude解釈(考察)を見る</summary>
+          <div class="detail-body"><p>(自動考察の生成に失敗しました: 終了コード1)</p></div>
+        </details>
+      </div>
+    </div>
+    
+    <div class="card loss">
+      <div class="card-body">
+        <div class="card-head">
+          <div>
+            <div class="code">5016 <span class="pill na">Tier C: 非該当</span></div>
+            <div class="name">JX金属</div>
+          </div>
+          <div class="pnl loss">
+            <div class="pct">-9.02%</div>
+            <div class="amt">前日終値2,012円→本日1,831円</div>
+          </div>
+        </div>
+        
+        <div class="metrics"><div><div class="m-label">配当利回り</div><div class="m-value">1.91%</div></div><div><div class="m-label">PER</div><div class="m-value">10.7倍</div></div><div><div class="m-label">PBR</div><div class="m-value">2.42倍</div></div><div><div class="m-label">含み損益</div><div class="m-value">-56.01%</div></div><div><div class="m-label">損益額</div><div class="m-value">-466,300円</div></div></div>
+        <div class="badges"></div>
+        <ul class="machine-facts"><li>価格が前回比-9.02%変化(2012.5→1831.0)</li><li>[開示] 直近35日以内に新規開示なし</li></ul>
+        
+        <div class="summary-text"></div>
+        
+        <details class="more">
+          <summary>Claude解釈(考察)を見る</summary>
+          <div class="detail-body"><p>(自動考察の生成に失敗しました: 終了コード1)</p></div>
+        </details>
+      </div>
+    </div>
+    
+    <div class="card loss">
+      <div class="card-body">
+        <div class="card-head">
+          <div>
+            <div class="code">5714 <span class="pill margin-mid">Tier B: 留保あり</span></div>
+            <div class="name">DOWA HLDG</div>
+          </div>
+          <div class="pnl loss">
+            <div class="pct">-6.38%</div>
+            <div class="amt">前日終値7,716円→本日7,224円</div>
+          </div>
+        </div>
+        
+        <div class="metrics"><div><div class="m-label">配当利回り</div><div class="m-value">5.74%</div></div><div><div class="m-label">PER</div><div class="m-value">4.7倍</div></div><div><div class="m-label">PBR</div><div class="m-value">0.88倍</div></div><div><div class="m-label">含み損益</div><div class="m-value">-22.22%</div></div><div><div class="m-label">損益額</div><div class="m-value">-2,064円</div></div></div>
+        <div class="badges"></div>
+        <ul class="machine-facts"><li>価格が前回比-6.38%変化(7716.0→7224.0)</li><li>[macro] XLB前営業日比: +0.22%</li><li>[為替感応度・暫定] 輸出系(コモディティ価格連動)(確信度: 中、投資Botter未検証)</li><li>[開示] 直近35日以内に新規開示なし</li></ul>
+        
+        <div class="summary-text"></div>
+        
+        <details class="more">
+          <summary>Claude解釈(考察)を見る</summary>
+          <div class="detail-body"><p>(自動考察の生成に失敗しました: 終了コード1)</p></div>
+        </details>
+      </div>
+    </div>
+    
+    <div class="card loss">
       <div class="card-body">
         <div class="card-head">
           <div>
             <div class="code">285A <span class="pill margin-mid">Tier B: 留保あり</span></div>
             <div class="name">キオクシアホールディングス</div>
           </div>
-          <div class="pnl gain">
-            <div class="pct">+1.59%</div>
-            <div class="amt">前日終値9,377円→本日9,526円</div>
+          <div class="pnl loss">
+            <div class="pct">-8.15%</div>
+            <div class="amt">前日終値9,526円→本日8,750円</div>
           </div>
         </div>
         
-        <div class="metrics"><div><div class="m-label">配当利回り</div><div class="m-value">0.64%</div></div><div><div class="m-label">PER</div><div class="m-value">12.8倍</div></div><div><div class="m-label">PBR</div><div class="m-value">5.20倍</div></div><div><div class="m-label">含み損益</div><div class="m-value">-52.18%</div></div><div><div class="m-label">損益額</div><div class="m-value">-311,827円</div></div></div>
+        <div class="metrics"><div><div class="m-label">配当利回り</div><div class="m-value">0.69%</div></div><div><div class="m-label">PER</div><div class="m-value">11.7倍</div></div><div><div class="m-label">PBR</div><div class="m-value">4.77倍</div></div><div><div class="m-label">含み損益</div><div class="m-value">-56.07%</div></div><div><div class="m-label">損益額</div><div class="m-value">-335,107円</div></div></div>
         <div class="badges"></div>
-        <ul class="machine-facts"><li>[macro] SOXX前営業日比: -5.02%</li><li>[watch] 常時ウォッチ指定銘柄</li><li>[為替感応度・暫定] 輸出系(為替感応度おそらく高)(確信度: 低〜中、投資Botter未検証)</li><li>[開示] 直近35日以内に新規開示なし</li></ul>
+        <ul class="machine-facts"><li>価格が前回比-8.15%変化(9526.0→8750.0)</li><li>[macro] SOXX前営業日比: +3.89%</li><li>[watch] 常時ウォッチ指定銘柄</li><li>[為替感応度・暫定] 輸出系(為替感応度おそらく高)(確信度: 低〜中、投資Botter未検証)</li><li>[開示] 直近35日以内に新規開示なし</li></ul>
         
         <div class="summary-text"></div>
         
@@ -283,11 +387,11 @@ footer p { margin: 0.5rem 0; }
 
 <section>
   <h2>変化なしの銘柄(圧縮表示)</h2>
-  <div class="lead">機械検知の閾値に達せず、常時ウォッチ指定にも入っていない11銘柄です。</div>
+  <div class="lead">機械検知の閾値に達せず、常時ウォッチ指定にも入っていない7銘柄です。</div>
   <div class="table-scroll">
     <table class="tag-table">
       <tr><th>銘柄</th><th class="num">現在値</th><th class="num">前日比</th><th class="num">含み損益</th><th class="num">配当利回り</th><th class="num">PER</th><th class="num">信用倍率</th></tr>
-      <tr><td class="name-cell">ムゲンエステート<span class="code">3299</span></td><td class="num">1,455円</td><td class="num pl-gain">+0.00%</td><td class="num pl-loss">-22.19%</td><td class="num">7.15%</td><td class="num">7.2倍</td><td class="num">1.81倍</td></tr><tr><td class="name-cell">日本化薬<span class="code">4272</span></td><td class="num">1,868円</td><td class="num pl-gain">+0.30%</td><td class="num pl-gain">+3.81%</td><td class="num">3.70%</td><td class="num">9.5倍</td><td class="num">12.15倍</td></tr><tr><td class="name-cell">JX金属<span class="code">5016</span></td><td class="num">2,012円</td><td class="num pl-gain">+1.26%</td><td class="num pl-loss">-51.65%</td><td class="num">1.76%</td><td class="num">11.8倍</td><td class="num">7.77倍</td></tr><tr><td class="name-cell">Gライト・再エネインフラ<span class="code">509A</span></td><td class="num">55,700円</td><td class="num pl-gain">+0.72%</td><td class="num pl-loss">-30.38%</td><td class="num">6.59%</td><td class="num">—</td><td class="num">—</td></tr><tr><td class="name-cell">DOWA HLDG<span class="code">5714</span></td><td class="num">7,716円</td><td class="num pl-gain">+1.59%</td><td class="num pl-loss">-16.93%</td><td class="num">5.46%</td><td class="num">5.0倍</td><td class="num">5.92倍</td></tr><tr><td class="name-cell">6594<span class="code">6594</span></td><td class="num">1,763円</td><td class="num pl-gain">+2.86%</td><td class="num pl-loss">-18.98%</td><td class="num">—</td><td class="num">—</td><td class="num">16.20倍</td></tr><tr><td class="name-cell">太陽誘電<span class="code">6976</span></td><td class="num">7,521円</td><td class="num pl-gain">+0.44%</td><td class="num pl-loss">-33.15%</td><td class="num">1.20%</td><td class="num">59.3倍</td><td class="num">4.32倍</td></tr><tr><td class="name-cell">川崎重工業<span class="code">7012</span></td><td class="num">1,818円</td><td class="num pl-gain">+0.94%</td><td class="num pl-loss">-41.35%</td><td class="num">2.18%</td><td class="num">13.1倍</td><td class="num">32.78倍</td></tr><tr><td class="name-cell">三井住友FG<span class="code">8316</span></td><td class="num">3,055円</td><td class="num pl-gain">+0.46%</td><td class="num pl-loss">-9.37%</td><td class="num">3.29%</td><td class="num">14.1倍</td><td class="num">21.34倍</td></tr><tr><td class="name-cell">三井住友FG<span class="code">8316</span></td><td class="num">3,055円</td><td class="num pl-gain">+0.46%</td><td class="num pl-loss">-9.37%</td><td class="num">3.29%</td><td class="num">14.1倍</td><td class="num">21.34倍</td></tr><tr><td class="name-cell">MRK HLDG<span class="code">9980</span></td><td class="num">81円</td><td class="num pl-gain">+0.00%</td><td class="num pl-loss">-19.00%</td><td class="num">1.23%</td><td class="num">7.1倍</td><td class="num">—</td></tr>
+      <tr><td class="name-cell">ムゲンエステート<span class="code">3299</span></td><td class="num">1,441円</td><td class="num pl-loss">-0.96%</td><td class="num pl-loss">-22.94%</td><td class="num">7.22%</td><td class="num">7.1倍</td><td class="num">1.81倍</td></tr><tr><td class="name-cell">日本化薬<span class="code">4272</span></td><td class="num">1,823円</td><td class="num pl-loss">-2.44%</td><td class="num pl-gain">+1.28%</td><td class="num">3.79%</td><td class="num">9.3倍</td><td class="num">12.15倍</td></tr><tr><td class="name-cell">6594<span class="code">6594</span></td><td class="num">1,725円</td><td class="num pl-loss">-2.16%</td><td class="num pl-loss">-20.73%</td><td class="num">—</td><td class="num">—</td><td class="num">16.20倍</td></tr><tr><td class="name-cell">川崎重工業<span class="code">7012</span></td><td class="num">1,804円</td><td class="num pl-loss">-0.72%</td><td class="num pl-loss">-41.77%</td><td class="num">2.17%</td><td class="num">13.0倍</td><td class="num">32.78倍</td></tr><tr><td class="name-cell">三井住友FG<span class="code">8316</span></td><td class="num">2,920円</td><td class="num pl-loss">-4.40%</td><td class="num pl-loss">-13.36%</td><td class="num">3.42%</td><td class="num">13.5倍</td><td class="num">21.34倍</td></tr><tr><td class="name-cell">三井住友FG<span class="code">8316</span></td><td class="num">2,920円</td><td class="num pl-loss">-4.40%</td><td class="num pl-loss">-13.36%</td><td class="num">3.42%</td><td class="num">13.5倍</td><td class="num">21.34倍</td></tr><tr><td class="name-cell">MRK HLDG<span class="code">9980</span></td><td class="num">79円</td><td class="num pl-loss">-2.47%</td><td class="num pl-loss">-21.00%</td><td class="num">1.27%</td><td class="num">7.0倍</td><td class="num">—</td></tr>
     </table>
   </div>
 </section>
